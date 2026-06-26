@@ -1,0 +1,3 @@
+{
+  "database": "cassandra://scylla.internal.otms:9042/employee?username=scylla&password=12345"
+}
